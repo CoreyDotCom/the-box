@@ -18,7 +18,7 @@ button:focus-visible,summary:focus-visible{outline:2px solid #e9b15e;outline-off
 h1{font:400 clamp(72px,17vmin,168px)/.9 "Grenze Gotisch",Grenze,serif;margin:0 0 4vh;color:#f3dcae;text-shadow:0 2px 3px #000,0 0 50px #000}
 #title p{max-width:34em;margin:0 0 12px;text-shadow:0 1px 3px #000}
 #title button{font-size:25px;padding:0 26px}#start{background:radial-gradient(closest-side,#0a0503d0,#0a050300)}
-#title #by{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));margin:0;font-size:15px;line-height:1.2;color:#e6d3b0cc}
+#title #by{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));margin:0;font-size:15px;line-height:1.2;text-align:right;color:#e6d3b0cc}#ver{display:block;font-size:14px;font-variant-numeric:lining-nums}
 #title button:hover,#hud button:hover,summary:hover{color:#ffd27d}
 #hud{opacity:0;visibility:hidden;transition:opacity 1.5s 1s}#hud.on{opacity:1;visibility:visible}
 #tools::before{content:"";position:fixed;left:0;bottom:0;width:min(560px,100vw);height:150px;background:radial-gradient(ellipse at 20% 100%,#0a0503d9,#0a050300 70%);pointer-events:none;z-index:-1}
@@ -33,6 +33,6 @@ summary{list-style:none;display:inline-flex;align-items:center;justify-content:c
 <canvas id="c" tabindex="0" aria-label="The Box: a three-dimensional puzzle box on a table. Drag parts to move them, drag empty space to look around."></canvas>
 <div id="hud"><p id="say" role="status"></p><div id="pocket" aria-hidden="true"></div><div id="tools"><button id="knock">Knock</button><button id="breathe">Breathe</button><button id="back">Step back</button></div>
 <details id="menu"><summary aria-label="Menu">&#8942;</summary><div><p id="how"></p><button id="snd">Sound on</button><button id="pic"></button><button id="redo">Start over</button></div></details></div>
-<div id="title" class="on"><h1>The Box</h1><p id="load">Planing the boards…</p><p id="why" role="alert" hidden></p><button id="start" hidden>Begin</button><button id="again" hidden>Start over</button><p id="by">A diversion by CoreyDotCom 2027</p></div>
+<div id="title" class="on"><h1>The Box</h1><p id="load">Planing the boards…</p><p id="why" role="alert" hidden></p><button id="start" hidden>Begin</button><button id="again" hidden>Start over</button><p id="by">A diversion by CoreyDotCom 2027<span id="ver">1.0005 · Jan 1, 1:54 PM</span></p></div>
 <script type="module" src="main.js"></script>
 </body></html>
